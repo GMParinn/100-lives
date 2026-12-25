@@ -1,4 +1,4 @@
-"""Turns data/facts.csv and the state outlines into site/data.js, checking everything on the way.
+"""Turns data/facts.csv and the state outlines into docs/data.js, checking everything on the way.
 usage: python3 scripts/build_data.py [states.geojson]"""
 import csv, json, sys, os, collections as C
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -51,7 +51,7 @@ for (s, n), z in sorted(d.items(), key=lambda k: (k[0][0], k[0][1])):
     out.append([label(s, n), states.index(s), vals, marks if marks.strip('.') else '', b.get('hindi_fix') or a['district_hindi'], b.get('also_known_as', ''), int(a['population'] or 0), int((a['census_code'] or '-0').split('-')[1]), *earlier((s, n))])
 assert len({(o[0], o[1]) for o in out}) == 707
 J = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
-with open(f'{ROOT}/site/data.js', 'w') as f:
+with open(f'{ROOT}/docs/data.js', 'w') as f:
     f.write('// Made by scripts/build_data.py. Do not edit by hand.\n// Each district: [name, state, values in the order of "facts", marks (s small sample, w withheld), Hindi name, other names, people in 2011, 2011 Census code]\n// The last two are 0 where the borders changed after 2011.\n// Then the 2015-16 values in the order of "facts4" (0 if there are none to compare) and their marks.\nwindow.L100={\n')
     f.write(f'facts:{J(facts)},\nfacts4:{J(facts4)},\nstates:{J(states)},\nd:[\n' + ',\n'.join(J(o) for o in out) + ']}\n')
-c = C.Counter(''.join(o[3] for o in out)); print('districts', len(out), 'facts', len(facts), 'small', c['s'], 'withheld', c['w'], 'KB', os.path.getsize(f'{ROOT}/site/data.js') // 1024)
+c = C.Counter(''.join(o[3] for o in out)); print('districts', len(out), 'facts', len(facts), 'small', c['s'], 'withheld', c['w'], 'KB', os.path.getsize(f'{ROOT}/docs/data.js') // 1024)

@@ -277,7 +277,8 @@ $('twin').onclick = () => { s.j = null; pair() }
 let kind = 'one', picture = null, turn = 0
 function card() {
   const f = s.f, [, cast] = F[ORDER[f]], [title, who, yes] = W(f), old = was(s.i, f), back = s.before && old !== null, now = val(s.i, f), v = back ? old : now
-  const base = { place: name(s.i), state: state(s.i), people: (i) => person(i, cast) }, credit = (y) => [T.credit(y), '100 Lives']
+  const address = location.protocol === 'https:' && !inClaude ? (location.host + location.pathname).replace(/\/(index\.html)?$/, '') : ''
+  const base = { address, place: name(s.i), state: state(s.i), people: (i) => person(i, cast) }, credit = (y) => [T.credit(y), '100 Lives']
   if (kind === 'two') return { ...base, title, lead: T.ofEvery(who), rest: '', note: `${old}% → ${now}%.${sure(s.i, f) ? '' : ' ' + T.maybe}`.replace('%.', '%' + T.end), foot: credit(`${T.before}, ${T.now}`), crowds: [[old, T.before], [now, T.now]].map(([x, year]) => ({ n: of100(x, f), big: words(x, f), year })) }
   const rough = (back ? wasMark(s.i, f) : mark(s.i, f)) === 's' ? ' ' + T.rough : ''
   return { ...base, title: '', lead: lang === 'hi' ? T.ofEvery(who) : '', rest: lang === 'hi' ? yes : `${T.ofEvery(who).replace('Of', 'of')} ${yes}`, note: (ratio(f) ? T.ratio(show(v, f)) : back ? T.sayBefore(v, now) : T.survey(v, MID[f])) + rough, foot: credit(back ? T.before : T.now), crowds: [{ n: of100(v, f), big: words(v, f), year: '' }] }

@@ -67,6 +67,8 @@ window.L100DRAW = async (canvas, card) => {
     card.crowds.forEach((c, i) => crowd(c.n, PAD + i * (half + 60) - 6, below - 4, half + 12, FLOOR - below + 4))
   }
   g.fillStyle = '#0b0b20'; g.globalAlpha = 0.78; g.fillRect(0, H - 118, W, 118); g.globalAlpha = 1; g.fillStyle = '#fff'
-  write(card.foot[1], W - PAD, H - 47, 40, 800, 'right'); const r = g.measureText(card.foot[1]).width
+  // On the public website the address goes under the name
+  write(card.foot[1], W - PAD, card.address ? H - 62 : H - 47, 40, 800, 'right'); let r = g.measureText(card.foot[1]).width
+  if (card.address) { write(card.address, W - PAD, H - 26, fit(card.address, 26, 500, 420), 500, 'right'); r = Math.max(r, g.measureText(card.address).width) }
   write(card.foot[0], PAD, H - 47, fit(card.foot[0], 30, 500, W - 2 * PAD - r - 30), 500)
 }

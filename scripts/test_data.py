@@ -1,7 +1,7 @@
-"""Checks that site/data.js still says what data/facts.csv says. usage: python3 scripts/test_data.py"""
+"""Checks that docs/data.js still says what data/facts.csv says. usage: python3 scripts/test_data.py"""
 import csv, json, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-t = open(f'{R}/site/data.js').read(); get = lambda k: json.loads(re.search(rf'^{k}:(.*?),?\}}?$', t, re.M)[1])
+t = open(f'{R}/docs/data.js').read(); get = lambda k: json.loads(re.search(rf'^{k}:(.*?),?\}}?$', t, re.M)[1])
 facts, states = get('facts'), get('states'); d = json.loads(t[t.index('\nd:[') + 3:t.rindex(']') + 1])
 src = {}
 for r in csv.DictReader(open(f'{R}/data/facts.csv', encoding='utf-8-sig')): src.setdefault((r['state'], r['district']), {})[r['fact_id']] = r

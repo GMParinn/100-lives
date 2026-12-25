@@ -1,4 +1,4 @@
-"""Turns the simplified 2011 district borders into site/map.js.
+"""Turns the simplified 2011 district borders into docs/map.js.
 usage: python3 scripts/build_map.py districts.geojson   (DataMeet Census_2011, projected and simplified with mapshaper; see README)"""
 import csv, json, os, sys, collections as C
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -40,7 +40,7 @@ out = []
 for s in states: out.append(''.join(f'M{a[0]} {a[1]}L{b[0]} {b[1]}' for (a, b), n in edges[s].items() if n % 2))
 assert {a[0] for a in areas} >= set(by) and len(areas) == 641
 J = lambda x: json.dumps(x, separators=(',', ':'))
-with open(f'{ROOT}/site/map.js', 'w') as f:
+with open(f'{ROOT}/docs/map.js', 'w') as f:
     f.write('// Made by scripts/build_map.py from DataMeet 2011 district borders (CC BY 2.5 IN). Do not edit by hand.\n// Each area: [2011 Census code, state, shape, latitude, longitude]\n')
     f.write(f'window.L100MAP={{\nh:{round((y1 - y0) * k)},\nstates:{J(out)},\nareas:[\n' + ',\n'.join(J(a) for a in areas) + ']}\n')
-print('areas', len(areas), 'matched', len(by), 'KB', os.path.getsize(f'{ROOT}/site/map.js') // 1024, 'states with no outline', [s for s, o in zip(states, out) if not o])
+print('areas', len(areas), 'matched', len(by), 'KB', os.path.getsize(f'{ROOT}/docs/map.js') // 1024, 'states with no outline', [s for s, o in zip(states, out) if not o])
