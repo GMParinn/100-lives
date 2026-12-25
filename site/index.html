@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>100 Lives</title>
-<meta name="claude:search" content="100 Lives shows life in each of India's 707 survey districts as a crowd of 100 people, from birth to home. Pick a district and step through 28 facts from the National Family Health Survey, see what stands out, see what changed since 2015-16 and how life differs 100 km away, find its closest match and compare two districts on a map of India. In English and Hindi. An illustrated data explorer in which the sky moves from dawn to night; also known as a district health and living conditions explorer.">
+<meta name="claude:search" content="100 Lives shows life in each of India's 707 survey districts as a crowd of 100 people, from birth to home. Pick a district and step through 28 facts from the National Family Health Survey, see what stands out, see what changed since 2015-16 and how life differs 100 km away, find its closest match and compare two districts on a map of India, and save pictures to share. In English and Hindi. An illustrated data explorer in which the sky moves from dawn to night; also known as a district health and living conditions explorer.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&family=Anek+Latin:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="styles.css">
@@ -19,7 +19,7 @@
     <p id="facts"></p>
     <p id="say" aria-live="polite"></p>
     <p id="about"></p>
-    <div id="when" role="group"><button type="button" data-w="1"></button><button type="button" data-w=""></button></div>
+    <div class="tools"><button id="share" type="button" data-t="share">Make a picture</button><div id="when" role="group"><button type="button" data-w="1"></button><button type="button" data-w=""></button></div></div>
   </div>
   <div class="wide"><div id="crowd" role="img"></div></div>
   <div class="wide foot"><nav id="chapters" aria-label="Stages of life"></nav>
@@ -50,9 +50,17 @@
     <p class="src" data-t="src"><b>Sources.</b> Survey: Ministry of Health and Family Welfare, Department of Health and Family Welfare, 2022, <a href="https://www.data.gov.in/resource/india-districts-factsheets-national-family-health-survey-nfhs-5-2019-2021-provisional">India Districts Factsheets of National Family Health Survey (NFHS) - 5, 2019-2021 (Provisional)</a>, Open Government Data Platform India, published under the <a href="https://www.data.gov.in/Godl">Government Open Data License - India</a>. Saiha, one Chandigarh figure and all 2015-16 figures: <a href="https://www.nfhsiips.in/nfhsuser/publication.php">NFHS-5 fact sheets</a>. People in 2011: <a href="https://censusindia.gov.in/nada/index.php/catalog/6191">Census of India 2011</a>, Office of the Registrar General, © ORGI. Map: <a href="https://github.com/datameet/maps/tree/master/Districts">DataMeet</a>, <a href="https://creativecommons.org/licenses/by/2.5/in/">CC BY 2.5 IN</a>, simplified; borders are approximate and some are disputed. Hindi names: <a href="https://www.wikidata.org">Wikidata</a> and <a href="https://hi.wikipedia.org">Hindi Wikipedia</a> (CC BY-SA), unofficial, with three corrected by us.</p>
   </div></div></section>
 </main>
+<dialog id="card" aria-labelledby="cardT">
+  <h2 id="cardT" data-t="shareT">A picture to share</h2>
+  <div id="kinds" role="group"><button type="button" data-k="one" data-t="one">This fact</button><button type="button" data-k="two" data-t="two">Then and now</button></div>
+  <img id="shot" alt="">
+  <p id="told" role="status"></p>
+  <div class="ends2"><button id="keepIt" type="button" data-t="keep">Save picture</button><button id="shut" type="button" data-t="shut">Close</button></div>
+</dialog>
 <script src="data.js"></script>
 <script src="map.js"></script>
 <script src="text.js"></script>
+<script src="share.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -25,7 +25,7 @@ def earlier(k):
 def label(s, n):
     if s == 'NCT of Delhi' and n not in ('New Delhi', 'Shahdara'): return n + ' Delhi'
     if s == 'Sikkim': return n.replace('  ', ' ').replace('District', 'Sikkim')
-    return {'Leh(Ladakh)': 'Leh', 'Nicobars': 'Nicobar'}.get(n, n)
+    return {'Leh(Ladakh)': 'Leh', 'Nicobars': 'Nicobar', 'Sri Potti Sriramulu Nello': 'Sri Potti Sriramulu Nellore', 'North Twenty Four Pargana': 'North Twenty Four Parganas', 'South Twenty Four Pargana': 'South Twenty Four Parganas'}.get(n, n)
 states = sorted({s for s, _ in d})
 # Second file: Hindi names and 2011 Census facts. names_extra.csv holds our own fixes and newer names, kept apart from it.
 info = {(r['state'], r['district']): r for r in csv.DictReader(open(f'{ROOT}/data/districts.csv', encoding='utf-8-sig'))}

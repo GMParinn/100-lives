@@ -83,14 +83,15 @@ document.body.insertAdjacentHTML('afterbegin', DEFS)
 const CLOTH = [['#d8344a', '#ffc845'], ['#14746f', '#f6e7c1'], ['#6a3fa0', '#ff9e6d'], ['#f07f22', '#8c1c3a'], ['#2360b5', '#ffd9e0'], ['#c2307a', '#7fd1c7'], ['#f2b01e', '#1f5d50']]
 const SKIN = ['#8d5a36', '#a86f45', '#74462a', '#bd8556']
 const rnd = (n) => { const x = Math.sin(n * 127.1 + 11.7) * 43758.5453; return x - Math.floor(x) }
+const person = (i, cast) => {
+  const [a, b] = CLOTH[Math.floor(rnd(i) * 7)], kinds = cast.split(' ')
+  return { a, b, k: cast === 'house' ? '#ffe9a8' : SKIN[Math.floor(rnd(i + 200) * 4)], h: '#22171c', x: +(rnd(i + 50) * 0.16 - 0.08).toFixed(2), y: +(rnd(i + 90) * 0.1 - 0.05).toFixed(2), kind: kinds[Math.floor(rnd(i + 400) * kinds.length)] }
+}
 let shown = ''
 function crowd(n, cast) {
-  const box = $('crowd'), kinds = cast.split(' ')
+  const box = $('crowd')
   if (shown !== cast) {
-    box.innerHTML = Array.from({ length: 100 }, (_, i) => {
-      const [a, b] = CLOTH[Math.floor(rnd(i) * 7)], k = SKIN[Math.floor(rnd(i + 200) * 4)]
-      return `<svg style="--ca:${a};--cb:${b};--ck:${cast === 'house' ? '#ffe9a8' : k};--x:${(rnd(i + 50) * 16 - 8).toFixed(0)}%;--y:${(rnd(i + 90) * 10 - 5).toFixed(0)}%"><use href="#${kinds[Math.floor(rnd(i + 400) * kinds.length)]}"/></svg>`
-    }).join('')
+    box.innerHTML = Array.from({ length: 100 }, (_, i) => { const p = person(i, cast); return `<svg style="--ca:${p.a};--cb:${p.b};--ck:${p.k};--x:${p.x * 100}%;--y:${p.y * 100}%"><use href="#${p.kind}"/></svg>` }).join('')
     shown = cast
   }
   ;[...box.children].forEach((e, i) => { e.style.setProperty('--t', `${i * 5}ms`); e.classList.toggle('on', i < n) })
@@ -126,6 +127,7 @@ function story() {
   $('prev').disabled = s.f === 0
   $('next').textContent = s.f === ORDER.length - 1 ? T.again : T.next
   $('when').hidden = moved(s.i, s.f) === null
+  $('share').hidden = v === null
   $('when').setAttribute('aria-label', T.when)
   ;[...$('when').children].forEach((b) => { b.textContent = b.dataset.w ? T.before : T.now; b.setAttribute('aria-pressed', !!b.dataset.w === back) })
 }
@@ -271,9 +273,48 @@ $('zoom').onclick = () => { s.zoom = !s.zoom; where() }
 $('gaps').onclick = (e) => { const b = e.target.closest('[data-i]'); if (b) { s.j = +b.dataset.i; pair(); $('pair').scrollIntoView() } }
 $('list').onclick = (e) => { const b = e.target.closest('[data-i]'); if (b) { go(+b.dataset.i); $('story').scrollIntoView() } }
 $('twin').onclick = () => { s.j = null; pair() }
+/* ---------- Pictures to share ---------- */
+let kind = 'one', picture = null, turn = 0
+function card() {
+  const f = s.f, [, cast] = F[ORDER[f]], [title, who, yes] = W(f), old = was(s.i, f), back = s.before && old !== null, now = val(s.i, f), v = back ? old : now
+  const base = { place: name(s.i), state: state(s.i), people: (i) => person(i, cast) }, credit = (y) => [T.credit(y), '100 Lives']
+  if (kind === 'two') return { ...base, title, lead: T.ofEvery(who), rest: '', note: `${old}% → ${now}%.${sure(s.i, f) ? '' : ' ' + T.maybe}`.replace('%.', '%' + T.end), foot: credit(`${T.before}, ${T.now}`), crowds: [[old, T.before], [now, T.now]].map(([x, year]) => ({ n: of100(x, f), big: words(x, f), year })) }
+  const rough = (back ? wasMark(s.i, f) : mark(s.i, f)) === 's' ? ' ' + T.rough : ''
+  return { ...base, title: '', lead: lang === 'hi' ? T.ofEvery(who) : '', rest: lang === 'hi' ? yes : `${T.ofEvery(who).replace('Of', 'of')} ${yes}`, note: (ratio(f) ? T.ratio(show(v, f)) : back ? T.sayBefore(v, now) : T.survey(v, MID[f])) + rough, foot: credit(back ? T.before : T.now), crowds: [{ n: of100(v, f), big: words(v, f), year: '' }] }
+}
+async function paintCard() {
+  const mine = ++turn, c = card(), canvas = document.createElement('canvas')
+  $('keepIt').disabled = true
+  ;[...$('kinds').children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.k === kind))
+  await window.L100DRAW(canvas, c)
+  const blob = await new Promise((r) => canvas.toBlob(r, 'image/png'))
+  if (mine !== turn || !blob) return
+  picture = new File([blob], `100-lives-${slug(s.i)}-${ORDER[s.f].replace(/_/g, '-')}${kind === 'two' ? '-change' : ''}.png`, { type: 'image/png' })
+  const src = canvas.toDataURL('image/png')
+  $('shot').src = src
+  $('shot').alt = [c.place, c.state, c.title, c.lead, ...c.crowds.map((x) => `${x.year} ${x.big}`), c.rest, c.note].filter(Boolean).join(', ')
+  $('keepIt').disabled = false
+}
+// In Claude the page asks Claude to save the file. Elsewhere, phones open their share menu and computers download it.
+const inClaude = !!window.claude?.use
+let saver = null
+if (inClaude) window.claude.use('downloads').then((d) => { saver = d; $('keepIt').hidden = !d }).catch(() => {})
+$('keepIt').hidden = inClaude
+$('share').onclick = () => { kind = 'one'; $('kinds').hidden = moved(s.i, s.f) === null; $('shot').removeAttribute('src'); $('told').textContent = T.hold; $('card').showModal(); paintCard() }
+$('kinds').onclick = (e) => { const b = e.target.closest('button'); if (b) { kind = b.dataset.k; paintCard() } }
+$('shut').onclick = () => $('card').close()
+$('card').onclick = (e) => { if (e.target === $('card')) $('card').close() }
+$('keepIt').onclick = async () => {
+  try {
+    if (saver) await saver.save({ filename: picture.name, data: picture })
+    else if (matchMedia('(pointer:coarse)').matches && navigator.canShare?.({ files: [picture] })) await navigator.share({ files: [picture] })
+    else { const a = document.createElement('a'); a.href = URL.createObjectURL(picture); a.download = picture.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9000) }
+    $('told').textContent = T.saved
+  } catch { $('told').textContent = T.hold }
+}
 addEventListener('hashchange', () => { if (fromHash()) { speak(lang); draw() } })
 $('lang').onclick = () => { speak(lang === 'hi' ? 'en' : 'hi'); go(s.i, s.j) }
-addEventListener('keydown', (e) => { if (e.target.matches('input,select') || scrollY > innerHeight * 0.6) return; if (e.key === 'ArrowRight') $('next').click(); if (e.key === 'ArrowLeft') $('prev').click() })
+addEventListener('keydown', (e) => { if ($('card').open || e.target.matches('input,select') || scrollY > innerHeight * 0.6) return; if (e.key === 'ArrowRight') $('next').click(); if (e.key === 'ArrowLeft') $('prev').click() })
 speak(lang)
 draw()
 }

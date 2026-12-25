@@ -5,6 +5,7 @@ Open `site/index.html`. It is plain HTML, CSS and JavaScript, with no server or 
 
 ## Files
 - `site/text.js`: every phrase in English and Hindi. Correct wording there. Fixed English text is in `site/index.html`.
+- `site/share.js`: draws the pictures people can save and share
 - `data/facts.csv`, `data/districts.csv`, `data/sources.csv`, `data/data_report.md`: the source figures, names, credits and notes
 - `data/nfhs4.csv`: 2015-16 figures, for districts whose borders match
 - `data/names_extra.csv`: Hindi corrections, and newer names for search
