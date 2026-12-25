@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>100 Lives</title>
+<meta name="claude:search" content="100 Lives shows life in each of India's 707 survey districts as a crowd of 100 people, from birth to home. Pick a district and step through 28 facts from the National Family Health Survey, see what stands out, see what changed since 2015-16 and how life differs 100 km away, find its closest match and compare two districts on a map of India. In English and Hindi. An illustrated data explorer in which the sky moves from dawn to night; also known as a district health and living conditions explorer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&family=Anek+Latin:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section id="story" class="scene" aria-label="100 lives">
+  <div class="sky" aria-hidden="true"><i id="sun"></i><svg id="land" preserveAspectRatio="none" viewBox="0 0 1200 300"><path class="hill3" d="M0 120Q160 20 330 95T660 70 930 90 1200 40V300H0Z"/><path class="hill2" d="M0 170Q210 90 420 150T820 130 1200 150V300H0Z"/><path class="hill1" d="M0 210Q300 165 620 200T1200 195V300H0Z"/></svg></div>
+  <div class="wide top">
+    <div class="pick"><label for="find" data-t="your">Your district</label><div class="combo"><input id="find" type="text" role="combobox" autocomplete="off" aria-expanded="false" aria-controls="found" placeholder="Type a district"><ul id="found" role="listbox" hidden></ul></div><button id="any" type="button" data-t="any">Surprise me</button><button id="lang" type="button"></button></div>
+  </div>
+  <div class="wide head">
+    <h1 data-t="title">If 100 people lived in <span id="place"></span></h1>
+    <p id="facts"></p>
+    <p id="say" aria-live="polite"></p>
+    <p id="about"></p>
+    <div id="when" role="group"><button type="button" data-w="1"></button><button type="button" data-w=""></button></div>
+  </div>
+  <div class="wide"><div id="crowd" role="img"></div></div>
+  <div class="wide foot"><nav id="chapters" aria-label="Stages of life"></nav>
+    <div class="step"><button id="prev" type="button" data-t="prev">Back</button><span id="count"></span><button id="next" type="button">Next</button></div></div>
+</section>
+<main>
+  <section class="wide" id="stand"><h2 id="standT"></h2><div id="cards"></div></section>
+  <section class="wide" id="change"><h2 id="changeT"></h2><p id="changeP"></p><div id="moves"></div></section>
+  <section class="wide" id="near"><h2 id="nearT"></h2><p id="nearP"></p><div id="gaps"></div></section>
+  <section class="tint" id="where"><div class="wide">
+    <h2 id="whereT"></h2><p id="whereP"></p>
+    <label for="fact" data-t="fact">Fact</label> <select id="fact"></select> <span class="keep"><label for="view" id="viewL">Show</label> <select id="view"></select></span>
+    <div id="hist"></div>
+    <div class="two"><div><button id="zoom" type="button"></button><div id="map"></div><div id="key"></div></div>
+      <div><label for="state" data-t="districts">Districts in</label> <select id="state"></select><ol id="list"></ol></div></div>
+  </div></section>
+  <section class="wide" id="pair"><h2 id="pairT"></h2><p id="pairP"></p>
+    <div class="pick plain"><label for="find2" data-t="compare">Compare with</label><div class="combo"><input id="find2" type="text" role="combobox" autocomplete="off" aria-expanded="false" aria-controls="found2"><ul id="found2" role="listbox" hidden></ul></div><button id="twin" type="button" data-t="twin">Closest match</button></div>
+    <div id="legend"></div><div id="table"></div></section>
+  <section class="tint" id="notes"><div class="wide"><h2 data-t="how">How to read this</h2><div class="cols">
+    <p data-t="n1"><b>Not the same 100 people.</b> Each fact is about a different group, such as babies, women in their twenties or homes, all surveyed in 2019 to 2021. It is a picture of one moment, not 100 people followed through life.</p>
+    <p data-t="n2"><b>Estimates, not a count.</b> The survey asks a sample of homes in each district, so small gaps between districts may be chance. “Rough” means only 25 to 49 people were asked. With fewer than 25, the survey gives no figure and neither do we.</p>
+    <p data-t="n3"><b>The middle district.</b> Line up all the districts from lowest to highest, and this is the one halfway along. Rankings here say only “higher” or “lower”. Many things shape these numbers, and this page can't show what causes them.</p>
+    <p data-t="n4"><b>Checked.</b> We compared every district with its official fact sheet. The figures shown here match, apart from one: the main data file gives Chandigarh 8.7% for hygienic period products. We show 93.4%, from its fact sheet.</p>
+    <p data-t="n7"><b>Change.</b> The 2015-16 figures are from the survey before (NFHS-4), printed in the same fact sheets. We compare only the 561 districts whose borders match, on 18 facts. We call a change under 5 points unsure, or under 10 for small groups: one-year-olds, women aged 20 to 24 and teenagers. That is our rough rule, not the survey's. Part of the 2019-21 survey took place during Covid.</p>
+    <p data-t="n5"><b>Left out.</b> Women's literacy is missing because two official sources disagree. Men's literacy isn't published for districts. </p>
+    <p data-t="n6"><b>Borders.</b> The survey uses districts as they were in March 2017, but the map we have shows 2011. We draw the 566 districts that didn't change. The other 141 are in the lists, and their old areas are striped. Distances are straight lines between district centres.</p>
+    <p class="src" data-t="src"><b>Sources.</b> Survey: Ministry of Health and Family Welfare, Department of Health and Family Welfare, 2022, <a href="https://www.data.gov.in/resource/india-districts-factsheets-national-family-health-survey-nfhs-5-2019-2021-provisional">India Districts Factsheets of National Family Health Survey (NFHS) - 5, 2019-2021 (Provisional)</a>, Open Government Data Platform India, published under the <a href="https://www.data.gov.in/Godl">Government Open Data License - India</a>. Saiha, one Chandigarh figure and all 2015-16 figures: <a href="https://www.nfhsiips.in/nfhsuser/publication.php">NFHS-5 fact sheets</a>. People in 2011: <a href="https://censusindia.gov.in/nada/index.php/catalog/6191">Census of India 2011</a>, Office of the Registrar General, © ORGI. Map: <a href="https://github.com/datameet/maps/tree/master/Districts">DataMeet</a>, <a href="https://creativecommons.org/licenses/by/2.5/in/">CC BY 2.5 IN</a>, simplified; borders are approximate and some are disputed. Hindi names: <a href="https://www.wikidata.org">Wikidata</a> and <a href="https://hi.wikipedia.org">Hindi Wikipedia</a> (CC BY-SA), unofficial, with three corrected by us.</p>
+  </div></div></section>
+</main>
+<script src="data.js"></script>
+<script src="map.js"></script>
+<script src="text.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

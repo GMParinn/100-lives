@@ -1,0 +1,708 @@
+state,district,district_hindi,census_code,population,population_year,area_km2,flag
+Andaman & Nicobar Islands,Nicobars,निकोबार,35-638,36842,2011,1841,unofficial
+Andaman & Nicobar Islands,North & Middle Andaman,उत्तर और मध्य अण्डमान,35-639,105597,2011,3736,unofficial
+Andaman & Nicobar Islands,South Andaman,दक्षिण अण्डमान,35-640,238142,2011,2672,unofficial
+Andhra Pradesh,Srikakulam,श्रीकाकुलम,28-542,2703114,2011,5837,unofficial
+Andhra Pradesh,Vizianagaram,विजयनगरम,28-543,2344474,2011,6539,unofficial
+Andhra Pradesh,Visakhapatnam,विशाखापत्तनम,28-544,4290589,2011,11161,unofficial
+Andhra Pradesh,East Godavari,पूर्व गोदावरी,,,,,unofficial;no_2011_match
+Andhra Pradesh,West Godavari,पश्चिम गोदावरी,,,,,unofficial;no_2011_match
+Andhra Pradesh,Krishna,कृष्णा,28-547,4517398,2011,8727,unofficial
+Andhra Pradesh,Guntur,गुन्टूर,28-548,4887813,2011,11391,unofficial
+Andhra Pradesh,Prakasam,प्रकासम,28-549,3397448,2011,17626,unofficial
+Andhra Pradesh,Sri Potti Sriramulu Nello,नेल्लोर,28-550,2963557,2011,13076,unofficial
+Andhra Pradesh,Y.S.R.,कडप्पा,28-551,2882469,2011,15359,unofficial
+Andhra Pradesh,Kurnool,कुर्नूल,28-552,4053463,2011,17658,unofficial
+Andhra Pradesh,Anantapur,अनन्तपुर,28-553,4081148,2011,19130,unofficial
+Andhra Pradesh,Chittoor,चित्तूर,28-554,4174064,2011,15152.000152556364,unofficial
+Arunachal Pradesh,Tawang,तवांग,12-245,49977,2011,2172,unofficial
+Arunachal Pradesh,West Kameng,पश्चिम कमेंग,12-246,83947,2011,7422,unofficial
+Arunachal Pradesh,East Kameng,पूर्व कमेंग,12-247,78690,2011,4134,unofficial
+Arunachal Pradesh,Papum Pare,पपुमपारे,12-248,176573,2011,3462,unofficial
+Arunachal Pradesh,Upper Subansiri,उपरी सुबनसिरी,12-249,83448,2011,7032.000000000002,unofficial
+Arunachal Pradesh,Upper Siang,उपरी सियांग,12-252,35320,2011,6589.999999999998,unofficial
+Arunachal Pradesh,Changlang,चांगलांग,12-253,148226,2011,4662,unofficial
+Arunachal Pradesh,Lower Subansiri,निचली सुबनसिरी,12-255,83030,2011,3507.9999999999995,unofficial
+Arunachal Pradesh,Dibang Valley,दिबांग घाटी,12-257,8004,2011,9129.000000000002,unofficial
+Arunachal Pradesh,Lower Dibang Valley,निचली दिबांग घाटी,12-258,54080,2011,3899.99820262115,unofficial
+Arunachal Pradesh,Anjaw,अंजॉ,12-260,21167,2011,6190,unofficial
+Arunachal Pradesh,East Siang,पूर्व सियांग,,,,,unofficial;no_2011_match
+Arunachal Pradesh,Kra Daadi,क्रा दादी,,,,,unofficial;no_2011_match
+Arunachal Pradesh,Kurung Kumey,कुरुंग कुमे,,,,,unofficial;no_2011_match
+Arunachal Pradesh,Lohit,लोहित,,,,,unofficial;no_2011_match
+Arunachal Pradesh,Longding,लोंगडिंग,,,,,unofficial;no_2011_match
+Arunachal Pradesh,Namsai,नामसाई,,,,,unofficial;no_2011_match
+Arunachal Pradesh,Siang,सियांग,,,,,unofficial;no_2011_match
+Arunachal Pradesh,Tirap,तिरप,,,,,unofficial;no_2011_match
+Arunachal Pradesh,West Siang,पश्चिम सियांग,,,,,unofficial;no_2011_match
+Assam,Kokrajhar,कोकराझाड़,18-300,887142,2011,3296,unofficial
+Assam,Goalpara,गोवालपारा,18-302,1008183,2011,1824.0000000000002,unofficial
+Assam,Barpeta,बारपेटा,18-303,1693622,2011,2282,unofficial
+Assam,Morigaon,मारिगांव,18-304,957423,2011,1551,unofficial
+Assam,Lakhimpur,लखीमपुर,18-307,1042137,2011,2277,unofficial
+Assam,Dhemaji,धेमाजी,18-308,686133,2011,3236.9999999999995,unofficial
+Assam,Tinsukia,तिनसुकिया,18-309,1327929,2011,3790,unofficial
+Assam,Dibrugarh,डिब्रूगढ़,18-310,1326335,2011,3381,unofficial
+Assam,Golaghat,गोलाघाट,18-313,1066888,2011,3502,unofficial
+Assam,Dima Hasao,डिमा हासाओ,18-315,214102,2011,4888,unofficial
+Assam,Cachar,काछाड़,18-316,1736617,2011,3786,unofficial
+Assam,Karimganj,करीमगंज,,,,,unofficial;no_2011_match
+Assam,Hailakandi,हैलाकन्दी,18-318,659296,2011,1327,unofficial
+Assam,Bongaigaon,बोंगाइगांव,18-319,738804,2011,1093,unofficial
+Assam,Chirang,चिरांग,18-320,482162,2011,1923,unofficial
+Assam,Kamrup,कामरूप,18-321,1517542,2011,3105,unofficial
+Assam,Kamrup Metropolitan,कामरूप महानगर,18-322,1253938,2011,955,unofficial
+Assam,Nalbari,नलबाड़ी,18-323,771639,2011,1052,unofficial
+Assam,Baksa,बक्सा,18-324,950075,2011,2457,unofficial
+Assam,Darrang,दरं,18-325,928500,2011,1585,unofficial
+Assam,Udalguri,उदलगुड़ी,18-326,831668,2011,2012,unofficial
+Assam,Biswanath,बिश्वनाथ,,,,,unofficial;no_2011_match
+Assam,Charaideo,चराईदेव,,,,,unofficial;no_2011_match
+Assam,Dhubri,धुबरी,,,,,unofficial;no_2011_match
+Assam,Hojai,होजई,,,,,unofficial;no_2011_match
+Assam,Jorhat,जोरहट,,,,,unofficial;no_2011_match
+Assam,Karbi Anglong,पूर्व कार्बी आंगलोंग,,,,,unofficial;no_2011_match
+Assam,Majuli,माजुली,,,,,unofficial;no_2011_match
+Assam,Nagaon,नगाँव,,,,,unofficial;no_2011_match
+Assam,Sivasagar,शिवसागर,,,,,unofficial;no_2011_match
+Assam,Sonitpur,शोणितपुर,,,,,unofficial;no_2011_match
+Assam,South Salmara Mancachar,दक्षिण सालमारा-मनकाचर,,,,,unofficial;no_2011_match
+Assam,West Karbi Anglong,पश्चिम कार्बी आंगलोंग,,,,,unofficial;no_2011_match
+Bihar,Pashchim Champaran,पश्चिम चंपारण,10-203,3935042,2011,5228,unofficial
+Bihar,Purba Champaran,पूर्वी चंपारण,10-204,5099371,2011,3968,unofficial
+Bihar,Sheohar,शिवहर,10-205,656246,2011,349,unofficial
+Bihar,Sitamarhi,सीतामढ़ी,10-206,3423574,2011,2294,unofficial
+Bihar,Madhubani,मधुबनी,10-207,4487379,2011,3501,unofficial
+Bihar,Supaul,सुपौल,10-208,2229076,2011,2425,unofficial
+Bihar,Araria,अररिया,10-209,2811569,2011,2830,unofficial
+Bihar,Kishanganj,किशनगंज,10-210,1690400,2011,1884,unofficial
+Bihar,Purnia,पूर्णिया,10-211,3264619,2011,3229,unofficial
+Bihar,Katihar,कटिहार,10-212,3071029,2011,3057,unofficial
+Bihar,Madhepura,मधेपुरा,10-213,2001762,2011,1788,unofficial
+Bihar,Saharsa,सहरसा,10-214,1900661,2011,1687,unofficial
+Bihar,Darbhanga,दरभंगा,10-215,3937385,2011,2279,unofficial
+Bihar,Muzaffarpur,मुजफ्फरपुर,10-216,4801062,2011,3172,unofficial
+Bihar,Gopalganj,गोपालगंज,10-217,2562012,2011,2033,unofficial
+Bihar,Siwan,सीवान,10-218,3330464,2011,2219,unofficial
+Bihar,Saran,सारन,10-219,3951862,2011,2641,unofficial
+Bihar,Vaishali,वैशाली,10-220,3495021,2011,2036,unofficial
+Bihar,Samastipur,समस्तीपुर,10-221,4261566,2011,2904,unofficial
+Bihar,Begusarai,बेगूसराय,10-222,2970541,2011,1918,unofficial
+Bihar,Khagaria,खगड़िया,10-223,1666886,2011,1486,unofficial
+Bihar,Bhagalpur,भागलपुर,10-224,3037766,2011,2569,unofficial
+Bihar,Banka,बांका,10-225,2034763,2011,3020,unofficial
+Bihar,Munger,मुंगेर,10-226,1367765,2011,1419,unofficial
+Bihar,Lakhisarai,लक्खिसराय,10-227,1000912,2011,1228,unofficial
+Bihar,Sheikhpura,शेखपुरा,10-228,636342,2011,689,unofficial
+Bihar,Nalanda,नालंदा,10-229,2877653,2011,2355,unofficial
+Bihar,Patna,पटना,10-230,5838465,2011,3202,unofficial
+Bihar,Bhojpur,भोजपुर,10-231,2728407,2011,2395,unofficial
+Bihar,Buxar,बक्सर,10-232,1706352,2011,1703,unofficial
+Bihar,Kaimur (Bhabua),कैमूर,10-233,1626384,2011,3332,unofficial
+Bihar,Rohtas,रोहतास,10-234,2959918,2011,3881,unofficial
+Bihar,Aurangabad,औरंगाबाद,10-235,2540073,2011,3305,unofficial
+Bihar,Gaya,गया,10-236,4391418,2011,4976,unofficial
+Bihar,Nawada,नवादा,10-237,2219146,2011,2494,unofficial
+Bihar,Jamui,जमुई,10-238,1760405,2011,3098,unofficial
+Bihar,Jehanabad,जहानाबाद,10-239,1125313,2011,931,unofficial
+Bihar,Arwal,अरवल,10-240,700843,2011,638,unofficial
+Chandigarh,Chandigarh,चंडीगढ़,04-055,1055450,2011,114,unofficial
+Chhattisgarh,Koriya,कोरिया,22-400,658917,2011,6604,unofficial
+Chhattisgarh,Jashpur,जशपुर,22-402,851669,2011,5838,unofficial
+Chhattisgarh,Raigarh,रायगढ,22-403,1493984,2011,7086,unofficial
+Chhattisgarh,Korba,कोरबा,22-404,1206640,2011,6598,unofficial
+Chhattisgarh,Janjgir - Champa,जांजगीर-चाम्पा,22-405,1619707,2011,3853,unofficial
+Chhattisgarh,Kabeerdham,कवर्धा,22-407,822526,2011,4235,unofficial
+Chhattisgarh,Rajnandgaon,राजनांदगाँव,22-408,1537133,2011,8070,unofficial
+Chhattisgarh,Mahasamund,महासमुन्द,22-411,1032754,2011,4790,unofficial
+Chhattisgarh,Dhamtari,धमतरी,22-412,799781,2011,4084,unofficial
+Chhattisgarh,Uttar Bastar Kanker,कांकेर,22-413,748941,2011,7161,unofficial
+Chhattisgarh,Narayanpur,नारायणपुर,22-415,139820,2011,4653,unofficial
+Chhattisgarh,Bijapur,बीजापुर,22-417,255230,2011,8530,unofficial
+Chhattisgarh,Balod,बालोद,,,,,unofficial;no_2011_match
+Chhattisgarh,Baloda Bazar,बलौदा बाज़ार,,,,,unofficial;no_2011_match
+Chhattisgarh,Balrampur,बलरामपूर रामानुजगंज,,,,,unofficial;no_2011_match
+Chhattisgarh,Bastar,बस्तर,,,,,unofficial;no_2011_match
+Chhattisgarh,Bemetara,बेमेतरा,,,,,unofficial;no_2011_match
+Chhattisgarh,Bilaspur,बिलासपुर,,,,,unofficial;no_2011_match
+Chhattisgarh,Dantewada,दन्तेवाड़ा,,,,,unofficial;no_2011_match
+Chhattisgarh,Durg,दुर्ग,,,,,unofficial;no_2011_match
+Chhattisgarh,Gariyaband,गरियाबंद,,,,,unofficial;no_2011_match
+Chhattisgarh,Kodagaon,कोंडागांव,,,,,unofficial;no_2011_match
+Chhattisgarh,Mungeli,मुंगेली,,,,,unofficial;no_2011_match
+Chhattisgarh,Raipur,रायपुर,,,,,unofficial;no_2011_match
+Chhattisgarh,Sukma,सुकमा,,,,,unofficial;no_2011_match
+Chhattisgarh,Surajpur,सूरजपुर,,,,,unofficial;no_2011_match
+Chhattisgarh,Surguja,सरगुजा,,,,,unofficial;no_2011_match
+Dadra and Nagar Haveli & Daman and Diu,Diu,दीव,25-494,52074,2011,39,unofficial
+Dadra and Nagar Haveli & Daman and Diu,Daman,दमन,25-495,191173,2011,72,unofficial
+Dadra and Nagar Haveli & Daman and Diu,Dadra & Nagar Haveli,दादर और नागर हवेली,26-496,343709,2011,491,unofficial
+Goa,North Goa,उत्तर गोवा,,,,,unofficial;no_2011_match
+Goa,South Goa,दक्षिण गोवा,,,,,unofficial;no_2011_match
+Gujarat,Kachchh,कच्छ,24-468,2092371,2011,45674,unofficial
+Gujarat,Banas Kantha,बनासकांठा,24-469,3120506,2011,10743,unofficial
+Gujarat,Patan,पाटन,24-470,1343734,2011,5792,unofficial
+Gujarat,Mahesana,महेसाना,24-471,2035064,2011,4401,unofficial
+Gujarat,Gandhinagar,गांधीनगर,24-473,1391753,2011,2140,unofficial
+Gujarat,Porbandar,पोरबन्दर,24-478,585449,2011,2316,unofficial
+Gujarat,Amreli,अमरेली,,,,,unofficial;no_2011_match
+Gujarat,Anand,आनन्द,24-482,2092745,2011,3204,unofficial
+Gujarat,Dohad,दाहोद,24-485,2127086,2011,3642,unofficial
+Gujarat,Narmada,नर्मदा,24-487,590297,2011,2817,unofficial
+Gujarat,Bharuch,भरूच,24-488,1551019,2011,6509,unofficial
+Gujarat,The Dangs,डांग,24-489,228291,2011,1765.9999973032948,unofficial
+Gujarat,Navsari,नवसारी,24-490,1329672,2011,2246,unofficial
+Gujarat,Valsad,वलसाड,24-491,1705678,2011,3008,unofficial
+Gujarat,Surat,सूरत,24-492,6081322,2011,4549,unofficial
+Gujarat,Tapi,तापी,24-493,807022,2011,3139,unofficial
+Gujarat,Ahmadabad,अहमदाबाद,,,,,unofficial;no_2011_match
+Gujarat,Aravali,अरवल्ली,,,,,unofficial;no_2011_match
+Gujarat,Bhavnagar,भावनगर,,,,,unofficial;no_2011_match
+Gujarat,Botad,बोटाद,,,,,unofficial;no_2011_match
+Gujarat,Chhota Udaipur,छोटा उदेपुर,,,,,unofficial;no_2011_match
+Gujarat,Devbhumi Dwarka,देवभूमि द्वारका,,,,,unofficial;no_2011_match
+Gujarat,Gir Somnath,गीर सोमनाथ,,,,,unofficial;no_2011_match
+Gujarat,Jamnagar,जामनगर,,,,,unofficial;no_2011_match
+Gujarat,Junagadh,जूनागढ़,,,,,unofficial;no_2011_match
+Gujarat,Kheda,खेड़ा,,,,,unofficial;no_2011_match
+Gujarat,Mahisagar,महीसागर,,,,,unofficial;no_2011_match
+Gujarat,Morbi,मोरबी,,,,,unofficial;no_2011_match
+Gujarat,Panch Mahals,पंचमहल,,,,,unofficial;no_2011_match
+Gujarat,Rajkot,राजकोट,,,,,unofficial;no_2011_match
+Gujarat,Sabar Kantha,साबरकंठा,,,,,unofficial;no_2011_match
+Gujarat,Surendranagar,सुरेन्द्रनगर,,,,,unofficial;no_2011_match
+Gujarat,Vadodara,वडोदरा,,,,,unofficial;no_2011_match
+Haryana,Panchkula,पंचकुला,06-069,561293,2011,897.9999179786504,unofficial
+Haryana,Ambala,अम्बाला,06-070,1128350,2011,1573.9999520709425,unofficial
+Haryana,Yamunanagar,यमुनानगर,06-071,1214205,2011,1767.9998547799714,unofficial
+Haryana,Kurukshetra,कुरुक्षेत्र,06-072,964655,2011,1529.9995148227852,unofficial
+Haryana,Kaithal,कैथल,06-073,1074304,2011,2316.9999251367117,unofficial
+Haryana,Karnal,करनाल,06-074,1505324,2011,2519.9998500161546,unofficial
+Haryana,Panipat,पानीपत,06-075,1205437,2011,1267.9959124636227,unofficial
+Haryana,Sonipat,सोनीपत,06-076,1450001,2011,2122,unofficial
+Haryana,Jind,जींद,06-077,1334152,2011,2702.002297510634,unofficial
+Haryana,Fatehabad,फतेहाबाद,06-078,942011,2011,2538.0047116599712,unofficial
+Haryana,Sirsa,सिरसा,06-079,1295189,2011,4277,unofficial
+Haryana,Hisar,हिसार,06-080,1743931,2011,3983,unofficial
+Haryana,Rohtak,रोहतक,06-082,1061204,2011,1745,unofficial
+Haryana,Jhajjar,झज्जर,06-083,958405,2011,1834,unofficial
+Haryana,Mahendragarh,महेंद्रगढ़,06-084,922088,2011,1899,unofficial
+Haryana,Rewari,रेवाड़ी,06-085,900332,2011,1594,unofficial
+Haryana,Gurgaon,गुड़गांव,06-086,1514432,2011,1258,unofficial
+Haryana,Mewat,मेवात,06-087,1089263,2011,1507,unofficial
+Haryana,Faridabad,फरीदाबाद,06-088,1809733,2011,741,unofficial
+Haryana,Palwal,पलवल,06-089,1042708,2011,1359,unofficial
+Haryana,Bhiwani,भिवानी,,,,,unofficial;no_2011_match
+Haryana,Charkhi Dadri,चरखी दादरी,,,,,unofficial;no_2011_match
+Himachal Pradesh,Chamba,चंबा,02-023,519080,2011,6522.0002245146725,unofficial
+Himachal Pradesh,Kangra,काँगड़ा,02-024,1510075,2011,5739.000080797061,unofficial
+Himachal Pradesh,Lahul & Spiti,लाहौल और स्पीति,02-025,31564,2011,13841.000106717893,unofficial
+Himachal Pradesh,Kullu,कुल्लू,02-026,437903,2011,5503.000197040496,unofficial
+Himachal Pradesh,Mandi,मंडी,02-027,999777,2011,3950.00032714741,unofficial
+Himachal Pradesh,Hamirpur,हमीरपुर,02-028,454768,2011,1117.999908243244,unofficial
+Himachal Pradesh,Una,उना,02-029,521173,2011,1539.9999053468234,unofficial
+Himachal Pradesh,Bilaspur,बिलासपुर,02-030,381956,2011,1167.0003378612182,unofficial
+Himachal Pradesh,Solan,सोलन,02-031,580320,2011,1936.0005246703984,unofficial
+Himachal Pradesh,Sirmaur,सिरमौर,02-032,529855,2011,2825.0001594548926,unofficial
+Himachal Pradesh,Shimla,शिमला,02-033,814010,2011,5131.000407287827,unofficial
+Himachal Pradesh,Kinnaur,किन्नौर,02-034,84121,2011,6400.999861719775,unofficial
+Jammu & Kashmir,Kupwara,कुपवाड़ा,01-001,870354,2011,2379,unofficial
+Jammu & Kashmir,Badgam,बड़गांव,01-002,753745,2011,1361,unofficial
+Jammu & Kashmir,Punch,पुंछ,01-005,476835,2011,1674,unofficial
+Jammu & Kashmir,Rajouri,राजौरी,01-006,642415,2011,2630,unofficial
+Jammu & Kashmir,Kathua,कठुआ,01-007,616435,2011,2502,unofficial
+Jammu & Kashmir,Baramula,बारामूला,01-008,1008039,2011,4243,unofficial
+Jammu & Kashmir,Bandipore,बांडीपूर,01-009,392232,2011,345,unofficial
+Jammu & Kashmir,Srinagar,श्रीनगर,01-010,1236829,2011,1979,unofficial
+Jammu & Kashmir,Ganderbal,गान्दरबल,01-011,297446,2011,259,unofficial
+Jammu & Kashmir,Pulwama,पुलवामा,01-012,560440,2011,1086,unofficial
+Jammu & Kashmir,Shupiyan,शोपियां,01-013,266215,2011,312,unofficial
+Jammu & Kashmir,Anantnag,अनन्तनाग,01-014,1078692,2011,3574,unofficial
+Jammu & Kashmir,Kulgam,कुलगाम,01-015,424483,2011,410,unofficial
+Jammu & Kashmir,Doda,डोडा,01-016,409936,2011,8912,unofficial
+Jammu & Kashmir,Ramban,रामबन,01-017,283713,2011,1329,unofficial
+Jammu & Kashmir,Kishtwar,किश्तवाड़,01-018,230696,2011,1644,unofficial
+Jammu & Kashmir,Udhampur,उधमपुर,01-019,554985,2011,2637,unofficial
+Jammu & Kashmir,Reasi,रियासी,01-020,314667,2011,1719,unofficial
+Jammu & Kashmir,Jammu,जम्मू,01-021,1529958,2011,2342,unofficial
+Jammu & Kashmir,Samba,सांबा,01-022,318898,2011,904,unofficial
+Jharkhand,Garhwa,गढवा,20-346,1322784,2011,4093,unofficial
+Jharkhand,Chatra,चतरा,20-347,1042886,2011,3718,unofficial
+Jharkhand,Kodarma,कोडरमा,20-348,716259,2011,2540,unofficial
+Jharkhand,Giridih,गिरीडीह,20-349,2445474,2011,4962,unofficial
+Jharkhand,Deoghar,देवघर,20-350,1492073,2011,2477,unofficial
+Jharkhand,Godda,गोड्डा,20-351,1313551,2011,2266.0042121427036,unofficial
+Jharkhand,Sahibganj,साहिबगंज,20-352,1150567,2011,2063,unofficial
+Jharkhand,Pakur,पाकुड़,20-353,900422,2011,1811,unofficial
+Jharkhand,Dhanbad,धनबाद,20-354,2684487,2011,2040,unofficial
+Jharkhand,Bokaro,बोकारो,20-355,2062330,2011,2883,unofficial
+Jharkhand,Lohardaga,लोहरदग्गा,20-356,461790,2011,1502,unofficial
+Jharkhand,Purbi Singhbhum,पूर्वी सिंहभूम,20-357,2293919,2011,3562,unofficial
+Jharkhand,Palamu,पलामू,20-358,1939869,2011,4393,unofficial
+Jharkhand,Latehar,लातेहार,20-359,726978,2011,4290.999999999999,unofficial
+Jharkhand,Hazaribagh,हजारीबाग,20-360,1734495,2011,3554.9999999999995,unofficial
+Jharkhand,Ramgarh,रामगढ़,20-361,949443,2011,1341.001708025763,unofficial
+Jharkhand,Dumka,दुमका,20-362,1321442,2011,3761.0000000000005,unofficial
+Jharkhand,Jamtara,जामताड़ा,20-363,791042,2011,1811,unofficial
+Jharkhand,Ranchi,राँची,20-364,2914253,2011,5097,unofficial
+Jharkhand,Khunti,खूंटी,20-365,531885,2011,2535.0032049617666,unofficial
+Jharkhand,Gumla,गुमला,20-366,1025213,2011,5360.000000000001,unofficial
+Jharkhand,Simdega,सिमडेगा,20-367,599578,2011,3774.000303945145,unofficial
+Jharkhand,Pashchimi Singhbhum,पश्चिमी सिंहभूम,20-368,1502338,2011,7223.996636703798,unofficial
+Jharkhand,Saraikela-Kharsawan,सराइकेला खरसावाँ,20-369,1065056,2011,2657.0037633799684,unofficial
+Karnataka,Belgaum,बेलगाम,29-555,4779661,2011,13433,unofficial
+Karnataka,Bagalkot,बागलकोट,29-556,1889752,2011,6552,unofficial
+Karnataka,Bijapur,बिजापुर,29-557,2177331,2011,10498,unofficial
+Karnataka,Bidar,बिदार,29-558,1703300,2011,5448,unofficial
+Karnataka,Raichur,रायचूड़,29-559,1928812,2011,8442,unofficial
+Karnataka,Koppal,कोप्पल,29-560,1389920,2011,5570,unofficial
+Karnataka,Gadag,गदग,29-561,1064570,2011,4657,unofficial
+Karnataka,Dharwad,धारवाड़,29-562,1847023,2011,4260,unofficial
+Karnataka,Uttara Kannada,उत्तर कन्नड़,29-563,1437169,2011,10277,unofficial
+Karnataka,Haveri,हावेरी,29-564,1597668,2011,4823,unofficial
+Karnataka,Bellary,बेल्लारी,29-565,2452595,2011,8461,unofficial
+Karnataka,Chitradurga,चित्रदुर्ग,29-566,1659456,2011,8436,unofficial
+Karnataka,Davanagere,दवाणगेरे,29-567,1945497,2011,5924,unofficial
+Karnataka,Shimoga,शिमोगा,29-568,1752753,2011,8478,unofficial
+Karnataka,Udupi,उडुपी,29-569,1177361,2011,3582,unofficial
+Karnataka,Chikmagalur,चिकमगलूर,29-570,1137961,2011,7202,unofficial
+Karnataka,Tumkur,तुमकुर,29-571,2678980,2011,10597,unofficial
+Karnataka,Bangalore,बेंगलूरु शहरी,29-572,9621551,2011,2196,unofficial
+Karnataka,Mandya,मांड्य,29-573,1805769,2011,4962,unofficial
+Karnataka,Hassan,हासन,29-574,1776421,2011,6814,unofficial
+Karnataka,Dakshina Kannada,दक्षिण कन्नड,29-575,2089649,2011,4861,unofficial
+Karnataka,Kodagu,कोडगु,29-576,554519,2011,4102,unofficial
+Karnataka,Mysore,मैसुरु,29-577,3001127,2011,6307,unofficial
+Karnataka,Chamarajanagar,चामाराजानगर,29-578,1020791,2011,5648,unofficial
+Karnataka,Gulbarga,कल्बुर्गि,29-579,2566326,2011,10954,unofficial
+Karnataka,Yadgir,यादगीर,29-580,1174271,2011,5270,unofficial
+Karnataka,Kolar,कोलार,29-581,1536401,2011,3979,unofficial
+Karnataka,Chikkaballapura,चिकबलापुरा,29-582,1255104,2011,4244,unofficial
+Karnataka,Bangalore Rural,बेंगलूरु ग्रामीण,29-583,990923,2011,2298,unofficial
+Karnataka,Ramanagara,रामनगरम,29-584,1082636,2011,3516,unofficial
+Kerala,Kasaragod,कासरगोड,32-588,1307375,2011,1989,unofficial
+Kerala,Kannur,कण्णूर,32-589,2523003,2011,2961,unofficial
+Kerala,Wayanad,वयनाडु,32-590,817420,2011,2130,unofficial
+Kerala,Kozhikode,कोष़िक्कोड,32-591,3086293,2011,2345,unofficial
+Kerala,Malappuram,मलप्पुरम,32-592,4112920,2011,3554,unofficial
+Kerala,Palakkad,पालक्काड,32-593,2809934,2011,4482,unofficial
+Kerala,Thrissur,तृश्शूर,32-594,3121200,2011,3027,unofficial
+Kerala,Ernakulam,एरणाकुलम,32-595,3282388,2011,3063,unofficial
+Kerala,Idukki,इडुक्कि,32-596,1108974,2011,4356,unofficial
+Kerala,Kottayam,कोट्टयम,32-597,1974551,2011,2206,unofficial
+Kerala,Alappuzha,आलप्पुषा,32-598,2127789,2011,1415,unofficial
+Kerala,Pathanamthitta,पत्तनमतिट्टा,32-599,1197412,2011,2652,unofficial
+Kerala,Kollam,कोल्लम,32-600,2635375,2011,2483,unofficial
+Kerala,Thiruvananthapuram,तिरुवनन्तपुरम,32-601,3301427,2011,2189,unofficial
+Ladakh,Leh(Ladakh),लेह,01-003,133487,2011,45110,unofficial
+Ladakh,Kargil,कारगिल,01-004,140802,2011,14036,unofficial
+Lakshadweep,Lakshadweep,लक्षद्वीप,31-587,64473,2011,30,unofficial
+Madhya Pradesh,Sheopur,श्योपुर,23-418,687861,2011,6606,unofficial
+Madhya Pradesh,Morena,मुरैना,23-419,1965970,2011,4989,unofficial
+Madhya Pradesh,Bhind,भिंड,23-420,1703005,2011,4459,unofficial
+Madhya Pradesh,Gwalior,ग्वालियर,23-421,2032036,2011,4560,unofficial
+Madhya Pradesh,Datia,दतिया,23-422,786754,2011,2902,unofficial
+Madhya Pradesh,Shivpuri,शिवपुरी,23-423,1726050,2011,10066,unofficial
+Madhya Pradesh,Tikamgarh,टीकमगढ़,23-424,1445166,2011,5048,unofficial
+Madhya Pradesh,Chhatarpur,छतरपुर,23-425,1762375,2011,8687,unofficial
+Madhya Pradesh,Panna,पन्ना,23-426,1016520,2011,7135,unofficial
+Madhya Pradesh,Sagar,सागर,23-427,2378458,2011,10252,unofficial
+Madhya Pradesh,Damoh,दमोह,23-428,1264219,2011,7306,unofficial
+Madhya Pradesh,Satna,सतना,23-429,2228935,2011,7502,unofficial
+Madhya Pradesh,Rewa,रीवा,23-430,2365106,2011,6314,unofficial
+Madhya Pradesh,Umaria,उमरिया,23-431,644758,2011,4076,unofficial
+Madhya Pradesh,Neemuch,नीमच,23-432,826067,2011,4256,unofficial
+Madhya Pradesh,Mandsaur,मंदसौर,23-433,1340411,2011,5535,unofficial
+Madhya Pradesh,Ratlam,रतलाम,23-434,1455069,2011,4861,unofficial
+Madhya Pradesh,Ujjain,उज्जैन,23-435,1986864,2011,6091,unofficial
+Madhya Pradesh,Dewas,देवास,23-437,1563715,2011,7020,unofficial
+Madhya Pradesh,Dhar,धार,23-438,2185793,2011,8153,unofficial
+Madhya Pradesh,Indore,इन्दौर,23-439,3276697,2011,3898,unofficial
+Madhya Pradesh,Khargone (West Nimar),खरगोन,23-440,1873046,2011,8025,unofficial
+Madhya Pradesh,Barwani,बड़वानी,23-441,1385881,2011,5427,unofficial
+Madhya Pradesh,Rajgarh,राजगढ़,23-442,1545814,2011,6153,unofficial
+Madhya Pradesh,Vidisha,विदिशा,23-443,1458875,2011,7371,unofficial
+Madhya Pradesh,Bhopal,भोपाल,23-444,2371061,2011,2772,unofficial
+Madhya Pradesh,Sehore,सिहोर,23-445,1311332,2011,6578,unofficial
+Madhya Pradesh,Raisen,रायसेन,23-446,1331597,2011,8466,unofficial
+Madhya Pradesh,Betul,बैतूल,23-447,1575362,2011,10043,unofficial
+Madhya Pradesh,Harda,हरदा,23-448,570465,2011,3334,unofficial
+Madhya Pradesh,Hoshangabad,नर्मदापुरम,23-449,1241350,2011,6703,unofficial
+Madhya Pradesh,Katni,कटनी,23-450,1292042,2011,4950,unofficial
+Madhya Pradesh,Jabalpur,जबलपुर,23-451,2463289,2011,5211,unofficial
+Madhya Pradesh,Narsimhapur,नरसिंहपुर,23-452,1091854,2011,5133,unofficial
+Madhya Pradesh,Dindori,डिंडौरी,23-453,704524,2011,7470,unofficial
+Madhya Pradesh,Mandla,मंडला,23-454,1054905,2011,5800,unofficial
+Madhya Pradesh,Chhindwara,छिन्दवाड़ा,23-455,2090922,2011,11815,unofficial
+Madhya Pradesh,Seoni,सिवनी,23-456,1379131,2011,8758,unofficial
+Madhya Pradesh,Balaghat,बालाघाट,23-457,1701698,2011,9229,unofficial
+Madhya Pradesh,Guna,गुना,23-458,1241519,2011,6390,unofficial
+Madhya Pradesh,Ashoknagar,अशोकनगर,23-459,845071,2011,4674,unofficial
+Madhya Pradesh,Shahdol,शहडोल,23-460,1066063,2011,6205,unofficial
+Madhya Pradesh,Anuppur,अनूपपुर,23-461,749237,2011,3747,unofficial
+Madhya Pradesh,Sidhi,सीधी,23-462,1127033,2011,4851,unofficial
+Madhya Pradesh,Singrauli,सिंगरौली,23-463,1178273,2011,5675,unofficial
+Madhya Pradesh,Jhabua,झाबुआ,23-464,1025048,2011,3600,unofficial
+Madhya Pradesh,Alirajpur,अलीराजपुर,23-465,728999,2011,3182,unofficial
+Madhya Pradesh,Khandwa (East Nimar),खांडवा,23-466,1310061,2011,7352,unofficial
+Madhya Pradesh,Burhanpur,बुरहानपुर,23-467,757847,2011,3427,unofficial
+Madhya Pradesh,Agar Malwa,आगर मालवा,,,,,unofficial;no_2011_match
+Madhya Pradesh,Shajapur,शाजापुर,,,,,unofficial;no_2011_match
+Maharashtra,Nandurbar,नंदुरबार,27-497,1648295,2011,5955,unofficial
+Maharashtra,Dhule,धुले,27-498,2050862,2011,7195,unofficial
+Maharashtra,Jalgaon,जळगाव,27-499,4229917,2011,11765,unofficial
+Maharashtra,Buldana,बुलढाणा,27-500,2586258,2011,9661,unofficial
+Maharashtra,Akola,अकोला,27-501,1813906,2011,5672.81,unofficial
+Maharashtra,Washim,वाशीम,27-502,1197160,2011,4901.1900000000005,unofficial
+Maharashtra,Amravati,अमरावती,27-503,2888445,2011,12210,unofficial
+Maharashtra,Wardha,वर्धा,27-504,1300774,2011,6309,unofficial
+Maharashtra,Nagpur,नागपुर,27-505,4653570,2011,9892,unofficial
+Maharashtra,Bhandara,भंडारा,27-506,1200334,2011,4087,unofficial
+Maharashtra,Gondiya,गोंदिया,27-507,1322507,2011,5234,unofficial
+Maharashtra,Gadchiroli,गढ़चिरौली,27-508,1072942,2011,14412,unofficial
+Maharashtra,Chandrapur,चंद्रपुर,27-509,2204307,2011,11443.000000000002,unofficial
+Maharashtra,Yavatmal,यवतमाल,27-510,2772348,2011,13582,unofficial
+Maharashtra,Nanded,नांदेड़,27-511,3361292,2011,10528,unofficial
+Maharashtra,Hingoli,हिंगोली,27-512,1177345,2011,4827,unofficial
+Maharashtra,Parbhani,परभणी,27-513,1836086,2011,6214,unofficial
+Maharashtra,Jalna,जालना,27-514,1959046,2011,7694.11,unofficial
+Maharashtra,Aurangabad,संभाजीनगर,27-515,3701282,2011,10130.89,unofficial
+Maharashtra,Nashik,नाशिक,27-516,6107187,2011,15530,unofficial
+Maharashtra,Mumbai Suburban,मुंबई उपनगरीय,27-518,9356962,2011,446,unofficial
+Maharashtra,Mumbai,मुंबई शहर,27-519,3085411,2011,157,unofficial
+Maharashtra,Raigarh,रायगढ़,27-520,2634200,2011,7152,unofficial
+Maharashtra,Pune,पुणे,27-521,9429408,2011,15643,unofficial
+Maharashtra,Ahmadnagar,अहिल्यानगर,27-522,4543159,2011,17048,unofficial
+Maharashtra,Bid,बीड,27-523,2585049,2011,10693,unofficial
+Maharashtra,Latur,लातूर,27-524,2454196,2011,7157,unofficial
+Maharashtra,Osmanabad,धाराशिव,27-525,1657576,2011,7569,unofficial
+Maharashtra,Solapur,सोलापुर,27-526,4317756,2011,14895,unofficial
+Maharashtra,Satara,सतारा,27-527,3003741,2011,10480,unofficial
+Maharashtra,Ratnagiri,रत्नागिरि,27-528,1615069,2011,8208,unofficial
+Maharashtra,Sindhudurg,सिंधुदुर्ग,27-529,849651,2011,5207,unofficial
+Maharashtra,Kolhapur,कोल्हापुर,27-530,3876001,2011,7685,unofficial
+Maharashtra,Sangli,सांगली,27-531,2822143,2011,8572,unofficial
+Maharashtra,Palghar,पालघर,,,,,unofficial;no_2011_match
+Maharashtra,Thane,ठाणे,,,,,unofficial;no_2011_match
+Manipur,Senapati,सेनापति,14-272,479148,2011,3271,unofficial
+Manipur,Tamenglong,तमेंगलॉन्ग,14-273,140651,2011,4391,unofficial
+Manipur,Churachandpur,चुराचांदपुर,14-274,274143,2011,4570,unofficial
+Manipur,Bishnupur,बिष्णुपुर,14-275,237399,2011,496,unofficial
+Manipur,Thoubal,थौबल,14-276,422168,2011,514,unofficial
+Manipur,Imphal West,इम्फाल पश्चिम,14-277,517992,2011,519,unofficial
+Manipur,Imphal East,इम्फाल पूर्व,14-278,456113,2011,709,unofficial
+Manipur,Ukhrul,उखरुल,14-279,183998,2011,4544,unofficial
+Manipur,Chandel,चन्डेल,14-280,144182,2011,3313,unofficial
+Meghalaya,South Garo Hills,दक्षिण गारो हिल्स,17-295,142334,2011,1887,unofficial
+Meghalaya,Ribhoi,री भोई,17-297,258840,2011,2448,unofficial
+Meghalaya,East Khasi Hills,पूर्वी खासी हिल्स,,,,,unofficial;no_2011_match
+Meghalaya,East Garo Hills,पूर्वी गारो हिल्स,,,,,unofficial;no_2011_match
+Meghalaya,East Jantia Hills,पूर्व जयन्तिया हिल्स,,,,,unofficial;no_2011_match
+Meghalaya,North Garo Hills,उत्तर गारो हिल्स,,,,,unofficial;no_2011_match
+Meghalaya,South West Garo Hills,दक्षिण पश्चिम गारो हिल्स,,,,,unofficial;no_2011_match
+Meghalaya,South West Khasi Hills,दक्षिण पश्चिम खासी हिल्स,,,,,unofficial;no_2011_match
+Meghalaya,West Garo Hills,पश्चिम गारो हिल्स,,,,,unofficial;no_2011_match
+Meghalaya,West Jaintia Hills,पश्चिम जयन्तिया हिल्स,,,,,unofficial;no_2011_match
+Meghalaya,West Khasi Hills,पश्चिम खासी हिल्स,,,,,unofficial;no_2011_match
+Mizoram,Saiha,सइहा,15-288,56574,2011,1399,unofficial
+Mizoram,Mamit,ममित,15-281,86364,2011,3025,unofficial
+Mizoram,Kolasib,कोलासिब,15-282,83955,2011,1382,unofficial
+Mizoram,Aizawl,आइजोल,15-283,400309,2011,3576,unofficial
+Mizoram,Champhai,चम्फाई,15-284,125745,2011,3185,unofficial
+Mizoram,Serchhip,सेरछिप,15-285,64937,2011,1421,unofficial
+Mizoram,Lunglei,लुंगलेई,15-286,161428,2011,4536,unofficial
+Mizoram,Lawngtlai,लॉन्गतलाई,15-287,117894,2011,2557,unofficial
+Nagaland,Mon,मोन,13-261,250260,2011,1786,unofficial
+Nagaland,Mokokchung,मोकोकचुआंग,13-262,194622,2011,1614.9999999999998,unofficial
+Nagaland,Zunheboto,ज़ुन्हेबोटो,13-263,140757,2011,1255,unofficial
+Nagaland,Wokha,वोखा,13-264,166343,2011,1627.9999999999998,unofficial
+Nagaland,Dimapur,दीमापुर,13-265,378811,2011,927.0000000000001,unofficial
+Nagaland,Phek,फेक,13-266,163418,2011,2025.9999999999995,unofficial
+Nagaland,Tuensang,ट्वेनसांग,13-267,196596,2011,2536,unofficial
+Nagaland,Longleng,लॉन्गलेन्ग,13-268,50484,2011,562,unofficial
+Nagaland,Kiphire,कैफाइर,13-269,74004,2011,1130,unofficial
+Nagaland,Kohima,कोहिमा,13-270,267988,2011,1463,unofficial
+Nagaland,Peren,पेरेन,13-271,95219,2011,1651,unofficial
+NCT of Delhi,Central,मध्य दिल्ली,,,,,unofficial;no_2011_match
+NCT of Delhi,East,पूर्व दिल्ली,,,,,unofficial;no_2011_match
+NCT of Delhi,New Delhi,नई दिल्ली,,,,,unofficial;no_2011_match
+NCT of Delhi,North,उत्तर दिल्ली,,,,,unofficial;no_2011_match
+NCT of Delhi,North East,उत्तर पूर्व दिल्ली,,,,,unofficial;no_2011_match
+NCT of Delhi,North West,उत्तर पश्चिम दिल्ली,,,,,unofficial;no_2011_match
+NCT of Delhi,Shahdara,शाहदरा,,,,,unofficial;no_2011_match
+NCT of Delhi,South,दक्षिण दिल्ली,,,,,unofficial;no_2011_match
+NCT of Delhi,South East,,,,,,unofficial_no_label_found;no_2011_match
+NCT of Delhi,South West,दक्षिण पश्चिम दिल्ली,,,,,unofficial;no_2011_match
+NCT of Delhi,West,पश्चिम दिल्ली,07-096,2543243,2011,130,unofficial
+Odisha,Bargarh,बरगड़,21-370,1481255,2011,5837,unofficial
+Odisha,Jharsuguda,झारसुगुड़ा,21-371,579505,2011,2114,unofficial
+Odisha,Sambalpur,सम्बलपुर,21-372,1041099,2011,6624,unofficial
+Odisha,Debagarh,देवगड़,21-373,312520,2011,2940,unofficial
+Odisha,Sundargarh,सुन्दरगड़,21-374,2093437,2011,9712,unofficial
+Odisha,Kendujhar,केन्दुझर,21-375,1801733,2011,8303,unofficial
+Odisha,Mayurbhanj,मयूरभंज,21-376,2519738,2011,10418,unofficial
+Odisha,Baleshwar,बालेश्वर,21-377,2320529,2011,3806,unofficial
+Odisha,Bhadrak,भद्रक,21-378,1506337,2011,2505,unofficial
+Odisha,Kendrapara,केन्द्रापड़ा,21-379,1440361,2011,2644,unofficial
+Odisha,Jagatsinghapur,जगतसिंहपुर,21-380,1136971,2011,1668,unofficial
+Odisha,Cuttack,कटक,21-381,2624470,2011,3932,unofficial
+Odisha,Jajapur,जाजपुर,21-382,1827192,2011,2899,unofficial
+Odisha,Dhenkanal,ढेन्कानाल,21-383,1192811,2011,4452,unofficial
+Odisha,Anugul,अनुगुल,21-384,1273821,2011,6375,unofficial
+Odisha,Nayagarh,नयागड़,21-385,962789,2011,3890,unofficial
+Odisha,Khordha,खोर्धा,21-386,2251673,2011,2813,unofficial
+Odisha,Puri,पुरी,21-387,1698730,2011,3479,unofficial
+Odisha,Ganjam,गंजाम,21-388,3529031,2011,8206,unofficial
+Odisha,Gajapati,गजपति,21-389,577817,2011,4325,unofficial
+Odisha,Kandhamal,कन्धमाल,21-390,733110,2011,8021,unofficial
+Odisha,Baudh,बौध,21-391,441162,2011,3098,unofficial
+Odisha,Subarnapur,सोनपुर,21-392,610183,2011,2337,unofficial
+Odisha,Balangir,बलांगिर,21-393,1648997,2011,6575,unofficial
+Odisha,Nuapada,नुआपड़ा,21-394,610382,2011,3852,unofficial
+Odisha,Kalahandi,कलाहान्डी,21-395,1576869,2011,7920,unofficial
+Odisha,Rayagada,रायगड़,21-396,967911,2011,7073,unofficial
+Odisha,Nabarangapur,नबरंगपुर,21-397,1220946,2011,5291,unofficial
+Odisha,Koraput,कोरापुट,21-398,1379647,2011,8807,unofficial
+Odisha,Malkangiri,मालकानगिरि,21-399,613192,2011,5791,unofficial
+Puducherry,Yanam,यानम,34-634,55626,2011,30,unofficial
+Puducherry,Puducherry,पुदुचेरी,34-635,950289,2011,294,unofficial
+Puducherry,Mahe,माहे,34-636,41816,2011,9,unofficial
+Puducherry,Karaikal,कराईकल,34-637,200222,2011,157,unofficial
+Punjab,Kapurthala,कपूरथला,03-036,815168,2011,1633.0021470810038,unofficial
+Punjab,Jalandhar,जालंधर,03-037,2193590,2011,2624,unofficial
+Punjab,Hoshiarpur,होशियारपुर,03-038,1586625,2011,3386.0013417644177,unofficial
+Punjab,Shahid Bhagat Singh Nagar,शहीद भगत सिंह नगर,03-039,612310,2011,1282.0029369038623,unofficial
+Punjab,Fatehgarh Sahib,फतेहगढ़ साहिब,03-040,600163,2011,1180,unofficial
+Punjab,Ludhiana,लुधियाना,03-041,3498739,2011,3578,unofficial
+Punjab,Moga,मोगा,03-042,995746,2011,2242,unofficial
+Punjab,Muktsar,मुक्तसर,03-044,901896,2011,2593,unofficial
+Punjab,Faridkot,फरीदकोट,03-045,617508,2011,1458,unofficial
+Punjab,Bathinda,भटिण्डा,03-046,1388525,2011,3353,unofficial
+Punjab,Mansa,मानसा,03-047,769751,2011,2198,unofficial
+Punjab,Patiala,पटियाला,03-048,1895686,2011,3325,unofficial
+Punjab,Amritsar,अमृतसर,03-049,2490656,2011,2683,unofficial
+Punjab,Tarn Taran,तरनतारन,03-050,1119627,2011,2414,unofficial
+Punjab,Rupnagar,रूपनगर,03-051,684627,2011,1356,unofficial
+Punjab,Sahibzada Ajit Singh Nagar,मोहाली,03-052,994628,2011,1094,unofficial
+Punjab,Sangrur,संगरूर,03-053,1655169,2011,3625,unofficial
+Punjab,Barnala,बरनाला,03-054,595527,2011,1482,unofficial
+Punjab,Fazilka,फाजिल्का,,,,,unofficial;no_2011_match
+Punjab,Firozpur,फिरोजपुर,,,,,unofficial;no_2011_match
+Punjab,Gurdaspur,गुरदासपुर,,,,,unofficial;no_2011_match
+Punjab,Pathankot,पठानकोट,,,,,unofficial;no_2011_match
+Rajasthan,Ganganagar,श्रीगंगानगर,08-099,1969168,2011,10978,unofficial
+Rajasthan,Hanumangarh,हनुमानगढ़,08-100,1774692,2011,9656,unofficial
+Rajasthan,Bikaner,बीकानेर,08-101,2363937,2011,30239,unofficial
+Rajasthan,Churu,चुरु,08-102,2039547,2011,13835,unofficial
+Rajasthan,Jhunjhunun,झुंझुनु,08-103,2137045,2011,5928,unofficial
+Rajasthan,Alwar,अलवर,08-104,3674179,2011,8380,unofficial
+Rajasthan,Bharatpur,भरतपुर,08-105,2548462,2011,5066,unofficial
+Rajasthan,Dhaulpur,धोलपुर,08-106,1206516,2011,3033,unofficial
+Rajasthan,Karauli,करौली,08-107,1458248,2011,5524,unofficial
+Rajasthan,Sawai Madhopur,सवाई माधोपुर,08-108,1335551,2011,4498,unofficial
+Rajasthan,Dausa,दौसा,08-109,1634409,2011,3432,unofficial
+Rajasthan,Jaipur,जयपुर,08-110,6626178,2011,11143,unofficial
+Rajasthan,Sikar,सीकर,08-111,2677333,2011,7732,unofficial
+Rajasthan,Nagaur,नागौर,08-112,3307743,2011,17718,unofficial
+Rajasthan,Jodhpur,जोधपुर,08-113,3687165,2011,22850,unofficial
+Rajasthan,Jaisalmer,जैसलमेर,08-114,669919,2011,38401,unofficial
+Rajasthan,Barmer,बाड़मेर,08-115,2603751,2011,28387,unofficial
+Rajasthan,Jalor,जालौर,08-116,1828730,2011,10640,unofficial
+Rajasthan,Sirohi,सिरोही,08-117,1036346,2011,5136,unofficial
+Rajasthan,Pali,पाली,08-118,2037573,2011,12387,unofficial
+Rajasthan,Ajmer,अजमेर,08-119,2583052,2011,8481,unofficial
+Rajasthan,Tonk,टोंक,08-120,1421326,2011,7194,unofficial
+Rajasthan,Bundi,बूँदी,08-121,1110906,2011,5776,unofficial
+Rajasthan,Bhilwara,भीलवाड़ा,08-122,2408523,2011,10455,unofficial
+Rajasthan,Rajsamand,राजसमंद,08-123,1156597,2011,4655,unofficial
+Rajasthan,Dungarpur,डूँगरपुर,08-124,1388552,2011,3770,unofficial
+Rajasthan,Banswara,बांसवाड़ा,08-125,1797485,2011,4522,unofficial
+Rajasthan,Chittaurgarh,चित्तौड़गढ़,08-126,1544338,2011,7821.999999999999,unofficial
+Rajasthan,Kota,कोटा,08-127,1951014,2011,5217,unofficial
+Rajasthan,Baran,बाराँ,08-128,1222755,2011,6992,unofficial
+Rajasthan,Jhalawar,झालावाड़,08-129,1411129,2011,6219,unofficial
+Rajasthan,Udaipur,उदयपुर,08-130,3068420,2011,11724,unofficial
+Rajasthan,Pratapgarh,प्रतापगढ़,08-131,867848,2011,4449,unofficial
+Sikkim,North  District,मंगन,11-241,43709,2011,4226,unofficial
+Sikkim,West District,ग्यालशिंग,11-242,136435,2011,1166,unofficial
+Sikkim,South District,नामची,11-243,146850,2011,750,unofficial
+Sikkim,East District,पूर्व सिक्किम,11-244,283583,2011,954,unofficial
+Tamil Nadu,Thiruvallur,तिरूवल्लुर,33-602,3728104,2011,3394,unofficial
+Tamil Nadu,Chennai,चेन्नई,33-603,4646732,2011,175,unofficial
+Tamil Nadu,Kancheepuram,काञ्चीपुरम,33-604,3998252,2011,4482.999999983322,unofficial
+Tamil Nadu,Vellore,वेल्लूर,33-605,3936331,2011,6075,unofficial
+Tamil Nadu,Tiruvannamalai,तिरुवण्णामलै,33-606,2464875,2011,6188.000190196117,unofficial
+Tamil Nadu,Viluppuram,विलुप्पुरम,33-607,3458873,2011,7194.000000000001,unofficial
+Tamil Nadu,Salem,सेलम,33-608,3482056,2011,5236.9991129776245,unofficial
+Tamil Nadu,Namakkal,नामक्कल,33-609,1726601,2011,3419.998817624214,unofficial
+Tamil Nadu,Erode,ईरोड,33-610,2251744,2011,5759.9970038841475,unofficial
+Tamil Nadu,The Nilgiris,नीलगिरि,33-611,735394,2011,2564.997344388933,unofficial
+Tamil Nadu,Dindigul,दिंडुक्कल,33-612,2159775,2011,6036,unofficial
+Tamil Nadu,Karur,करूर,33-613,1064493,2011,2904,unofficial
+Tamil Nadu,Tiruchirappalli,तिरुच्चिराप्पल्ली,33-614,2722290,2011,4509,unofficial
+Tamil Nadu,Perambalur,पेरम्बलुर,33-615,565223,2011,1756,unofficial
+Tamil Nadu,Ariyalur,अरियलूर,33-616,754894,2011,1940.0020922957456,unofficial
+Tamil Nadu,Cuddalore,कुड्डालोर,33-617,2605914,2011,3702.9999743296858,unofficial
+Tamil Nadu,Nagapattinam,नागपट्टिनम,33-618,1616450,2011,2568.997363248056,unofficial
+Tamil Nadu,Thiruvarur,तिरुवारूर,33-619,1264277,2011,2274.0042677106085,unofficial
+Tamil Nadu,Thanjavur,तञ्चावूर,33-620,2405890,2011,3410.9995919269336,unofficial
+Tamil Nadu,Pudukkottai,पुदुक्कोट्टै,33-621,1618345,2011,4644.000000000001,unofficial
+Tamil Nadu,Sivaganga,शिवगंगा,33-622,1339101,2011,4233,unofficial
+Tamil Nadu,Madurai,मदुरै,33-623,3038252,2011,3710.0014517563372,unofficial
+Tamil Nadu,Theni,थेनी,33-624,1245899,2011,2868.0001629193075,unofficial
+Tamil Nadu,Virudhunagar,विरुदुनगर,33-625,1942288,2011,4240.998101463051,unofficial
+Tamil Nadu,Ramanathapuram,रामनाथपुरम,33-626,1353445,2011,4103.999538381393,unofficial
+Tamil Nadu,Thoothukkudi,तूत्तुक्कुडी,33-627,1750176,2011,4745,unofficial
+Tamil Nadu,Tirunelveli,तिरुनेलवेली,33-628,3077233,2011,6693,unofficial
+Tamil Nadu,Kanniyakumari,कन्याकुमारी,33-629,1870374,2011,1683.99887541413,unofficial
+Tamil Nadu,Dharmapuri,धर्मपुरी,33-630,1506843,2011,4497,unofficial
+Tamil Nadu,Krishnagiri,कृष्णगिरि,33-631,1879809,2011,5129,unofficial
+Tamil Nadu,Coimbatore,कोयम्बत्तूर,33-632,3458045,2011,4731.997040741916,unofficial
+Tamil Nadu,Tiruppur,तिरुप्पूर,33-633,2479052,2011,5187,unofficial
+Telangana,Adilabad,अदिलाबाद,,,,,unofficial;no_2011_match
+Telangana,Bhadradri Kothagudem,भद्राद्री कोठागुडम,,,,,unofficial;no_2011_match
+Telangana,Hyderabad,हैदराबाद,28-536,3943323,2011,216.9995611129232,unofficial
+Telangana,Jagitial,जगित्याल,,,,,unofficial;no_2011_match
+Telangana,Jangoan,जनगाँव,,,,,unofficial;no_2011_match
+Telangana,Jayashankar Bhupalapally,जयशंकर,,,,,unofficial;no_2011_match
+Telangana,Jogulamba Gadwal,जोगुलाम्बा गद्वाल,,,,,unofficial;no_2011_match
+Telangana,Kamareddy,कामारेड्डी,,,,,unofficial;no_2011_match
+Telangana,Karimnagar,करीमनगर,,,,,unofficial;no_2011_match
+Telangana,Khammam,खम्मम,,,,,unofficial;no_2011_match
+Telangana,Komaram Bheem Asifabad,कोमाराम भीम आसिफ़ाबाद,,,,,unofficial;no_2011_match
+Telangana,Mahabubabad,महबूबाबाद,,,,,unofficial;no_2011_match
+Telangana,Mahabubnagar,महबूबनगर,,,,,unofficial;no_2011_match
+Telangana,Mancherial,मंचेरियल,,,,,unofficial;no_2011_match
+Telangana,Medak,मेदक,,,,,unofficial;no_2011_match
+Telangana,Medchal-Malkajgiri,मेडचल-मलकाजगिरि,,,,,unofficial;no_2011_match
+Telangana,Nagarkurnool,नगरकरनूल,,,,,unofficial;no_2011_match
+Telangana,Nalgonda,नलगोंडा,,,,,unofficial;no_2011_match
+Telangana,Nirmal,निर्मल,,,,,unofficial;no_2011_match
+Telangana,Nizamabad,निजामाबाद,,,,,unofficial;no_2011_match
+Telangana,Peddapalli,पेद्दापल्ली,,,,,unofficial;no_2011_match
+Telangana,Rajanna Sircilla,राजन्ना सिरसिल्ला,,,,,unofficial;no_2011_match
+Telangana,Ranga Reddy,रंगारेड्डी,,,,,unofficial;no_2011_match
+Telangana,Sangareddy,संगारेड्डी,,,,,unofficial;no_2011_match
+Telangana,Siddipet,सिद्दिपेट,,,,,unofficial;no_2011_match
+Telangana,Suryapet,सूर्यापेट,,,,,unofficial;no_2011_match
+Telangana,Vikarabad,विकाराबाद,,,,,unofficial;no_2011_match
+Telangana,Wanaparthy,वानपर्ति,,,,,unofficial;no_2011_match
+Telangana,Warangal Rural,वारंगल,,,,,unofficial;no_2011_match
+Telangana,Warangal Urban,वारंगल (शहरी),,,,,unofficial;no_2011_match
+Telangana,Yadadri Bhuvanagiri,यदाद्री भुवनगरी,,,,,unofficial;no_2011_match
+Tripura,Dhalai,धलाई,16-291,378230,2011,2400,unofficial
+Tripura,Gomati,गोमती,,,,,unofficial;no_2011_match
+Tripura,Khowai,खोवाई,,,,,unofficial;no_2011_match
+Tripura,North Tripura,उत्तर त्रिपुरा,,,,,unofficial;no_2011_match
+Tripura,Sepahijala,सिपाहीजला,,,,,unofficial;no_2011_match
+Tripura,South Tripura,दक्षिण त्रिपुरा,,,,,unofficial;no_2011_match
+Tripura,Unakoti,उनाकोटी,,,,,unofficial;no_2011_match
+Tripura,West Tripura,पश्चिम त्रिपुरा,,,,,unofficial;no_2011_match
+Uttar Pradesh,Saharanpur,सहारनपुर,09-132,3466382,2011,3689,unofficial
+Uttar Pradesh,Bijnor,बिजनौर,09-134,3682713,2011,4561,unofficial
+Uttar Pradesh,Rampur,रामपुर,09-136,2335819,2011,2367,unofficial
+Uttar Pradesh,Jyotiba Phule Nagar,अमरोहा,09-137,1840221,2011,2249,unofficial
+Uttar Pradesh,Meerut,मेरठ,09-138,3443689,2011,2559,unofficial
+Uttar Pradesh,Baghpat,बागपत,09-139,1303048,2011,1321,unofficial
+Uttar Pradesh,Gautam Buddha Nagar,गौतम बुद्ध नगर,09-141,1648115,2011,1282,unofficial
+Uttar Pradesh,Bulandshahr,बुलन्दशहर,09-142,3499171,2011,4512,unofficial
+Uttar Pradesh,Aligarh,अलीगढ़,09-143,3673889,2011,3650,unofficial
+Uttar Pradesh,Mahamaya Nagar,हाथरस,09-144,1564708,2011,1840,unofficial
+Uttar Pradesh,Mathura,मथुरा,09-145,2547184,2011,3340,unofficial
+Uttar Pradesh,Agra,आगरा,09-146,4418797,2011,4041,unofficial
+Uttar Pradesh,Firozabad,फ़िरोज़ाबाद,09-147,2498156,2011,2407,unofficial
+Uttar Pradesh,Mainpuri,मैनपुरी,09-148,1868529,2011,2760,unofficial
+Uttar Pradesh,Bareilly,बरेली,09-150,4448359,2011,4120,unofficial
+Uttar Pradesh,Pilibhit,पीलभीत,09-151,2031007,2011,3686,unofficial
+Uttar Pradesh,Shahjahanpur,शाहजहाँपुर,09-152,3006538,2011,4388,unofficial
+Uttar Pradesh,Kheri,लखीमपुर खीरी,09-153,4021243,2011,7680,unofficial
+Uttar Pradesh,Sitapur,सीतापुर,09-154,4483992,2011,5743,unofficial
+Uttar Pradesh,Hardoi,हरदोई,09-155,4092845,2011,5986,unofficial
+Uttar Pradesh,Unnao,उन्नाव,09-156,3108367,2011,4558,unofficial
+Uttar Pradesh,Lucknow,लखनऊ,09-157,4589838,2011,2528,unofficial
+Uttar Pradesh,Farrukhabad,फ़र्रूख़ाबाद,09-159,1885204,2011,2181,unofficial
+Uttar Pradesh,Kannauj,कन्नौज,09-160,1656616,2011,2093,unofficial
+Uttar Pradesh,Etawah,इटावा,09-161,1581810,2011,2311,unofficial
+Uttar Pradesh,Auraiya,औरैया,09-162,1379545,2011,2016,unofficial
+Uttar Pradesh,Kanpur Dehat,कानपुर देहात,09-163,1796184,2011,3021,unofficial
+Uttar Pradesh,Kanpur Nagar,कानपुर,09-164,4581268,2011,3155,unofficial
+Uttar Pradesh,Jalaun,जालौन,09-165,1689974,2011,4565,unofficial
+Uttar Pradesh,Jhansi,झांसी,09-166,1998603,2011,5024,unofficial
+Uttar Pradesh,Lalitpur,ललितपुर,09-167,1221592,2011,5039,unofficial
+Uttar Pradesh,Hamirpur,हमीरपुर,09-168,1104285,2011,4021,unofficial
+Uttar Pradesh,Mahoba,महोबा,09-169,875958,2011,3144,unofficial
+Uttar Pradesh,Banda,बांदा,09-170,1799410,2011,4408,unofficial
+Uttar Pradesh,Chitrakoot,चित्रकूट,09-171,991730,2011,3216,unofficial
+Uttar Pradesh,Fatehpur,फतेहपुर,09-172,2632733,2011,4152,unofficial
+Uttar Pradesh,Pratapgarh,प्रतापगढ़,09-173,3209141,2011,3717,unofficial
+Uttar Pradesh,Kaushambi,कौशाम्बी,09-174,1599596,2011,1779,unofficial
+Uttar Pradesh,Allahabad,प्रयागराज,09-175,5954391,2011,5482,unofficial
+Uttar Pradesh,Bara Banki,बाराबांकी,09-176,3260699,2011,4402,unofficial
+Uttar Pradesh,Faizabad,अयोध्या,09-177,2470996,2011,2341,unofficial
+Uttar Pradesh,Ambedkar Nagar,आंबेडकर नगर,09-178,2397888,2011,2350,unofficial
+Uttar Pradesh,Bahraich,बहराइच,09-180,3487731,2011,5237,unofficial
+Uttar Pradesh,Shrawasti,श्रावस्ती,09-181,1117361,2011,1640,unofficial
+Uttar Pradesh,Balrampur,बलरामपुर,09-182,2148665,2011,3349,unofficial
+Uttar Pradesh,Gonda,गोंडा,09-183,3433919,2011,4003,unofficial
+Uttar Pradesh,Siddharthnagar,सिद्धार्थनगर,09-184,2559297,2011,2895,unofficial
+Uttar Pradesh,Basti,बस्ती,09-185,2464464,2011,2688,unofficial
+Uttar Pradesh,Sant Kabir Nagar,संत कबीर नगर,09-186,1715183,2011,1646,unofficial
+Uttar Pradesh,Mahrajganj,महाराजगंज,09-187,2684703,2011,2952,unofficial
+Uttar Pradesh,Gorakhpur,गोरखपुर,09-188,4440895,2011,3321,unofficial
+Uttar Pradesh,Kushinagar,कुशीनगर,09-189,3564544,2011,2905,unofficial
+Uttar Pradesh,Deoria,देवरिया,09-190,3100946,2011,2540,unofficial
+Uttar Pradesh,Azamgarh,आजमगढ़,09-191,4613913,2011,4054,unofficial
+Uttar Pradesh,Mau,मऊ,09-192,2205968,2011,1713,unofficial
+Uttar Pradesh,Ballia,बलिया,09-193,3239774,2011,2981,unofficial
+Uttar Pradesh,Jaunpur,जौनपुर,09-194,4494204,2011,4038,unofficial
+Uttar Pradesh,Ghazipur,गाजीपुर,09-195,3620268,2011,3377,unofficial
+Uttar Pradesh,Chandauli,चन्दौली,09-196,1952756,2011,2541,unofficial
+Uttar Pradesh,Varanasi,वाराणसी,09-197,3676841,2011,1535,unofficial
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),भदोही,09-198,1578213,2011,1015,unofficial
+Uttar Pradesh,Mirzapur,मिर्ज़ापुर,09-199,2496970,2011,4405,unofficial
+Uttar Pradesh,Sonbhadra,सोनभद्र,09-200,1862559,2011,6905,unofficial
+Uttar Pradesh,Etah,एटा,09-201,1774480,2011,2431,unofficial
+Uttar Pradesh,Kanshiram Nagar,कासगंज,09-202,1436719,2011,1955,unofficial
+Uttar Pradesh,Amethi,अमेठी,,,,,unofficial;no_2011_match
+Uttar Pradesh,Budaun,बदायूँ,,,,,unofficial;no_2011_match
+Uttar Pradesh,Ghaziabad,गाज़ियाबाद,,,,,unofficial;no_2011_match
+Uttar Pradesh,Hapur,हापुड़,,,,,unofficial;no_2011_match
+Uttar Pradesh,Moradabad,मुरादाबाद,,,,,unofficial;no_2011_match
+Uttar Pradesh,Muzaffarnagar,मुज़फ़्फ़र नगर,,,,,unofficial;no_2011_match
+Uttar Pradesh,Rae Bareli,रायबरेली,,,,,unofficial;no_2011_match
+Uttar Pradesh,Sambhal,संभल,,,,,unofficial;no_2011_match
+Uttar Pradesh,Shamli,शामली,,,,,unofficial;no_2011_match
+Uttar Pradesh,Sultanpur,सुल्तानपुर,,,,,unofficial;no_2011_match
+Uttarakhand,Uttarkashi,उत्तरकाशी,05-056,330086,2011,8016,unofficial
+Uttarakhand,Chamoli,चमोली गढ़वाल,05-057,391605,2011,8029.999497604924,unofficial
+Uttarakhand,Rudraprayag,रुद्रप्रयाग,05-058,242285,2011,1984,unofficial
+Uttarakhand,Tehri Garhwal,टिहरी गढ़वाल,05-059,618931,2011,3642,unofficial
+Uttarakhand,Dehradun,देहरादून,05-060,1696694,2011,3088,unofficial
+Uttarakhand,Garhwal,पौड़ी गढ़वाल,05-061,687271,2011,5329,unofficial
+Uttarakhand,Pithoragarh,पिथौरागढ़,05-062,483439,2011,7090,unofficial
+Uttarakhand,Bageshwar,बागेश्वर,05-063,259898,2011,2241,unofficial
+Uttarakhand,Almora,अल्मोड़ा,05-064,622506,2011,3144,unofficial
+Uttarakhand,Champawat,चम्पावत,05-065,259648,2011,1766,unofficial
+Uttarakhand,Nainital,नैनीताल,05-066,954605,2011,4251,unofficial
+Uttarakhand,Udham Singh Nagar,उधम सिंह नगर,05-067,1648902,2011,2542,unofficial
+Uttarakhand,Hardwar,हरिद्वार,05-068,1890422,2011,2360,unofficial
+West Bengal,Darjiling,दार्जीलिंग,19-327,1846823,2011,3149,unofficial
+West Bengal,Jalpaiguri,जलपाईगुड़ी,,,,,unofficial;no_2011_match
+West Bengal,Koch Bihar,कूचबिहार,,,,,unofficial;no_2011_match
+West Bengal,Uttar Dinajpur,उत्तर दिनाजपुर,19-330,3007134,2011,3140,unofficial
+West Bengal,Dakshin Dinajpur,दक्षिण दिनाजपुर,19-331,1676276,2011,2219,unofficial
+West Bengal,Maldah,मालदा,,,,,unofficial;no_2011_match
+West Bengal,Murshidabad,मुर्शिदाबाद,19-333,7103807,2011,5324,unofficial
+West Bengal,Birbhum,बीरभूम,19-334,3502404,2011,4545,unofficial
+West Bengal,Nadia,नदिया,,,,,unofficial;no_2011_match
+West Bengal,North Twenty Four Pargana,उत्तर २४ परगना,19-337,10009781,2011,4094,unofficial
+West Bengal,Hugli,हुगली,19-338,5519145,2011,3149,unofficial
+West Bengal,Bankura,बांकुड़ा,19-339,3596674,2011,6882,unofficial
+West Bengal,Puruliya,पुरुलिया,19-340,2930115,2011,6259,unofficial
+West Bengal,Haora,हावड़ा,19-341,4850029,2011,1467,unofficial
+West Bengal,Kolkata,कोलकाता,19-342,4496694,2011,185,unofficial
+West Bengal,South Twenty Four Pargana,दक्षिण २४ परगना,19-343,8161961,2011,9960,unofficial
+West Bengal,Paschim Medinipur,पश्चिम मेदिनीपुर,19-344,5913457,2011,9368,unofficial
+West Bengal,Purba Medinipur,पूर्व मेदिनीपुर,19-345,5095875,2011,4712.999763774556,unofficial
+West Bengal,Paschim Barddhaman,पश्चिम बर्धमान,,,,,unofficial;no_2011_match
+West Bengal,Purba Barddhaman,पूर्व बर्धमान,,,,,unofficial;no_2011_match
